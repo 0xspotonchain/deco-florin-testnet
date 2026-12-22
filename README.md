@@ -6,9 +6,9 @@
 
 ## What was done
 
-Florin was exercised on Robinhood Chain testnet (chain ID `46630`) on 2026-12-21: **trove opened with 10 SPY collateral and 2,000 FUSD borrowed (collateral ratio 364.43%)**, and **1,000 FUSD provided to the Stability Pool**. Wallet now: **1,000 FUSD + 1,090 SPY** (crossed 1,000 SPY milestone; latest tx https://explorer.testnet.chain.robinhood.com/tx/0x933a7228fe6e294b0d307fb0bafc3db3c187ec2346089bf05aefd34c63155dad, next claim 22:31 GMT+7).
+Florin was exercised on Robinhood Chain testnet (chain ID `46630`) on 2026-12-21: **trove opened with 10 SPY collateral and 2,000 FUSD borrowed (collateral ratio 364.43%)**, and **1,000 FUSD provided to the Stability Pool**. Wallet now: **1,000 FUSD + 2,090 SPY** (crossed 2,000 SPY milestone; latest tx https://explorer.testnet.chain.robinhood.com/tx/0x9d598120a75514469f1d6856534fc34c4fa2720be377431f09183ce54a7a5030, next claim 18:31 GMT+7).
 
-- Latest claim transaction: https://explorer.testnet.chain.robinhood.com/tx/0x933a7228fe6e294b0d307fb0bafc3db3c187ec2346089bf05aefd34c63155dad (crossed 1,000 SPY milestone; next claim 22:31 GMT+7); recorded-run claim transaction: https://explorer.testnet.chain.robinhood.com/tx/0x4283b0abf6a6c68016b320ef572e8f624e3761f7263c92356385a3371b2fe83f
+- Latest claim transaction: https://explorer.testnet.chain.robinhood.com/tx/0x9d598120a75514469f1d6856534fc34c4fa2720be377431f09183ce54a7a5030 (crossed 2,000 SPY milestone; next claim 18:31 GMT+7); recorded-run claim transaction: https://explorer.testnet.chain.robinhood.com/tx/0x4283b0abf6a6c68016b320ef572e8f624e3761f7263c92356385a3371b2fe83f
 - openTrove transaction: https://explorer.testnet.chain.robinhood.com/tx/0xa7e62175ba4c9f2943f7c5c13899b0403a3baa35251bd99c4448c7ecfdb78c31
 - Stability Pool provide transaction: https://explorer.testnet.chain.robinhood.com/tx/0x7e1467eb27183d0542461a8d52ee5f3e9e751ec192b7e04081573e964bee5f98
 - Explorer: https://explorer.testnet.chain.robinhood.com/
@@ -17,7 +17,7 @@ Florin was exercised on Robinhood Chain testnet (chain ID `46630`) on 2026-12-21
 - Borrowed: 2,000 FUSD
 - Collateral ratio: 364.43%
 - Stability Pool: 1,000 FUSD provided
-- Wallet: 1,000 FUSD + 1,090 SPY (crossed 1,000 SPY milestone; next claim 22:31 GMT+7)
+- Wallet: 1,000 FUSD + 2,090 SPY (crossed 2,000 SPY milestone; next claim 18:31 GMT+7)
 - Reward: **no confirmed reward** — nothing here promises points, an airdrop, or mainnet value.
 
 ## Step by step
@@ -32,10 +32,10 @@ Florin was exercised on Robinhood Chain testnet (chain ID `46630`) on 2026-12-21
 
 ## Status (exact)
 
-- 100 SPY claimed in recorded run: done, transaction above. Latest claim crossed 1,000 SPY milestone (wallet 1,090 SPY + 1,000 FUSD), latest transaction above, next claim 22:31 GMT+7.
+- 100 SPY claimed in recorded run: done, transaction above. Latest claim crossed 2,000 SPY milestone (wallet 2,090 SPY + 1,000 FUSD), latest transaction above, next claim 18:31 GMT+7.
 - Trove: open — 10 SPY collateral, 2,000 FUSD borrowed, collateral ratio 364.43%, openTrove transaction above.
 - Stability Pool: 1,000 FUSD provided, provide transaction above.
-- Wallet: 1,000 FUSD + 1,090 SPY (crossed 1,000 SPY milestone; next claim 22:31 GMT+7).
+- Wallet: 1,000 FUSD + 2,090 SPY (crossed 2,000 SPY milestone; next claim 18:31 GMT+7).
 - Reward: no confirmed reward.
 
 ## Safety
